@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Weather App</title>
+    <link rel="icon" href="/assets/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -143,54 +144,24 @@
     <footer class="footer">
         <div class="footer-content">
             <span>&copy; 2024 Weather App. All rights reserved.</span>
-          </div>
+        </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <script src="script.js"></script>
-    <script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script src="script.js"></script>
+        <script>
 
-        const checkbox = document.getElementById('checkbox')
+            const checkbox = document.getElementById('checkbox')
 
-        const sunriseimg = document.getElementById('sunriseimg')
-        const sunsetimg = document.getElementById('sunsetimg')
-        const windimg = document.getElementById('windimg')
-        const humidityimg = document.getElementById('humidityimg')
-        const pressureimg = document.getElementById('pressureimg')
-        const visibilityimg = document.getElementById('visibilityimg')
+            const sunriseimg = document.getElementById('sunriseimg')
+            const sunsetimg = document.getElementById('sunsetimg')
+            const windimg = document.getElementById('windimg')
+            const humidityimg = document.getElementById('humidityimg')
+            const pressureimg = document.getElementById('pressureimg')
+            const visibilityimg = document.getElementById('visibilityimg')
 
-        // Set default theme on load
-        window.addEventListener('DOMContentLoaded', () => {
-            document.body.classList.add('bg-dark'); // Default to dark mode
-
-                sunriseimg.src = "/assets/sunrise.svg"
-                sunsetimg.src = "/assets/sunset.svg"
-                windimg.src = "/assets/wind.svg"
-                pressureimg.src = "/assets/pressure.svg"
-                humidityimg.src = "/assets/humidity.svg"
-                visibilityimg.src = "/assets/visibility.svg"
-
-            checkbox.checked = false;
-        });
-
-        checkbox.addEventListener("change", () => {
-            console.log('Checkbox changed:', checkbox.checked);
-            // Toggle dark/light mode
-            if (checkbox.checked) {
-                document.body.classList.remove('bg-dark');
-                document.body.classList.add('bg-light');
-
-                sunriseimg.src = "/assets/white_bg/sunrise-white 1.svg"
-                sunsetimg.src ="/assets/white_bg/sunset-white 1.svg"
-                windimg.src = "/assets/white/wind 1.svg"
-                pressureimg.src = "/assets/white_bg/pressure-white 1.svg"
-                humidityimg.src = "/assets/white_bg/humidity 1.svg"
-                visibilityimg.src = "/assets/white/uv-white 1.svg"
-
-
-
-            } else {
-                document.body.classList.remove('bg-light');
-                document.body.classList.add('bg-dark');
+            // Set default theme on load
+            window.addEventListener('DOMContentLoaded', () => {
+                document.body.classList.add('bg-dark'); // Default to dark mode
 
                 sunriseimg.src = "/assets/sunrise.svg"
                 sunsetimg.src = "/assets/sunset.svg"
@@ -198,14 +169,44 @@
                 pressureimg.src = "/assets/pressure.svg"
                 humidityimg.src = "/assets/humidity.svg"
                 visibilityimg.src = "/assets/visibility.svg"
-            }
-        })
+
+                checkbox.checked = false;
+            });
+
+            checkbox.addEventListener("change", () => {
+                console.log('Checkbox changed:', checkbox.checked);
+                // Toggle dark/light mode
+                if (checkbox.checked) {
+                    document.body.classList.remove('bg-dark');
+                    document.body.classList.add('bg-light');
+
+                    sunriseimg.src = "/assets/white_bg/sunrise-white 1.svg"
+                    sunsetimg.src = "/assets/white_bg/sunset-white 1.svg"
+                    windimg.src = "/assets/white/wind 1.svg"
+                    pressureimg.src = "/assets/white_bg/pressure-white 1.svg"
+                    humidityimg.src = "/assets/white_bg/humidity 1.svg"
+                    visibilityimg.src = "/assets/white/uv-white 1.svg"
+
+
+
+                } else {
+                    document.body.classList.remove('bg-light');
+                    document.body.classList.add('bg-dark');
+
+                    sunriseimg.src = "/assets/sunrise.svg"
+                    sunsetimg.src = "/assets/sunset.svg"
+                    windimg.src = "/assets/wind.svg"
+                    pressureimg.src = "/assets/pressure.svg"
+                    humidityimg.src = "/assets/humidity.svg"
+                    visibilityimg.src = "/assets/visibility.svg"
+                }
+            })
 
 
 
 
 
-    </script>
+        </script>
 
 </body>
 
